@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Global typography enhancements */
+h1, h2, h3, h4, h5, h6 {
+	font-family: "Poppins", "Figtree", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+}
+
+/* Provide a utility class for heading weight/spacing that matches the design */
+.heading-tight {
+	letter-spacing: -0.02em;
+}
+
+/* Make images use consistent object-fit and display */
+img { object-fit: cover; max-width: 100%; height: auto; }
